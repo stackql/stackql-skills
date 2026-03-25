@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(command -v stackql)",
+      "Bash(stackql --version)",
+      "Bash(stackql exec:*)",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(r[''''name'''']\\) for r in data[:15]]\")",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(f\"\"{r[''''name'''']:30s} {r[''''type'''']}\"\"\\) for r in data[:10]]\")",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(f\"\"{r[''''MethodName'''']:40s} {r[''''SQLVerb'''']}\"\"\\) for r in data]\")"
+    ]
+  }
+}

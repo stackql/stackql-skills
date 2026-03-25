@@ -1,0 +1,13 @@
+{
+  "name": "stackql-skills",
+  "description": "StackQL-powered skills for Claude Code: query cloud infrastructure and SaaS APIs using SQL, explore provider schemas, create notebooks with pystackql magic commands, manage deployments with stackql-deploy, search docs, and recover session context.",
+  "version": "0.1.0",
+  "author": {
+    "name": "stackql",
+    "url": "https://github.com/stackql"
+  },
+  "repository": "https://github.com/stackql/stackql-skills",
+  "homepage": "https://stackql.io",
+  "license": "MIT",
+  "keywords": ["stackql", "stackql-deploy", "pystackql", "cloud", "infrastructure", "sql", "iac", "query", "google", "aws", "azure", "github", "provider", "explore", "deploy", "ci-cd", "jupyter", "notebook"]
+}
